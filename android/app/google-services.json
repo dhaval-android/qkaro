@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95539963128",
+    "project_id": "qkaro-aurasetu",
+    "storage_bucket": "qkaro-aurasetu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95539963128:android:f0905f0d13553bf245070d",
+        "android_client_info": {
+          "package_name": "com.aurasetu.qkaro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVOoCJnALixZS0AoF0yTavSbklixSNotU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
